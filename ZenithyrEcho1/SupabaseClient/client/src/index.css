@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Spoon Tracker Color Palette - Light Mode */
+  --background: hsl(24, 10%, 98%);
+  --foreground: hsl(222, 47%, 11%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(222, 47%, 11%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(222, 47%, 11%);
+  --primary: hsl(278, 94%, 32%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(279, 94%, 43%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215, 16%, 47%);
+  --accent: hsl(258, 90%, 66%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(4, 90%, 58%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --success: hsl(122, 39%, 49%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
+  --ring: hsl(278, 94%, 32%);
+  --chart-1: hsl(278, 94%, 32%);
+  --chart-2: hsl(122, 39%, 49%);
+  --chart-3: hsl(279, 94%, 43%);
+  --chart-4: hsl(258, 90%, 66%);
+  --chart-5: hsl(4, 90%, 58%);
+  --sidebar: hsl(210, 40%, 96%);
+  --sidebar-foreground: hsl(222, 47%, 11%);
+  --sidebar-primary: hsl(278, 94%, 32%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(214, 32%, 91%);
+  --sidebar-accent-foreground: hsl(278, 94%, 32%);
+  --sidebar-border: hsl(214, 32%, 91%);
+  --sidebar-ring: hsl(278, 94%, 32%);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00), 0px 1px 2px -1px hsl(199, 89%, 48%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00), 0px 1px 2px -1px hsl(199, 89%, 48%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00), 0px 2px 4px -1px hsl(199, 89%, 48%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00), 0px 4px 6px -1px hsl(199, 89%, 48%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00), 0px 8px 10px -1px hsl(199, 89%, 48%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(199, 89%, 48%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  /* Dark Mode Colors */
+  --background: hsl(222, 47%, 7%);
+  --foreground: hsl(210, 40%, 96%);
+  --card: hsl(222, 47%, 11%);
+  --card-foreground: hsl(210, 40%, 96%);
+  --popover: hsl(222, 47%, 7%);
+  --popover-foreground: hsl(210, 40%, 96%);
+  --primary: hsl(278, 94%, 42%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(279, 94%, 53%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(222, 47%, 15%);
+  --muted-foreground: hsl(215, 16%, 57%);
+  --accent: hsl(258, 90%, 76%);
+  --accent-foreground: hsl(222, 47%, 11%);
+  --destructive: hsl(4, 90%, 68%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --success: hsl(122, 39%, 59%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --border: hsl(222, 47%, 20%);
+  --input: hsl(222, 47%, 20%);
+  --ring: hsl(278, 94%, 42%);
+  --sidebar: hsl(222, 47%, 11%);
+  --sidebar-foreground: hsl(210, 40%, 96%);
+  --sidebar-primary: hsl(278, 94%, 42%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(222, 47%, 20%);
+  --sidebar-accent-foreground: hsl(278, 94%, 42%);
+  --sidebar-border: hsl(222, 47%, 20%);
+  --sidebar-ring: hsl(278, 94%, 42%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(135deg, hsl(270, 60%, 90%) 0%, hsl(210, 60%, 92%) 100%);
+    min-height: 100vh;
+  }
+
+  .dark body {
+    background: linear-gradient(135deg, hsl(270, 50%, 12%) 0%, hsl(210, 50%, 12%) 100%);
+  }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Progress ring styles */
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+  transition: stroke-dashoffset 0.5s ease;
+}
